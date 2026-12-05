@@ -1,0 +1,23 @@
+{
+  "name": "sessionist",
+  "description": "Sessionist: a flight recorder for your AI agent. Records every run on your machine over OpenTelemetry; your coding agent reads the recording.",
+  "owner": {
+    "name": "Sessionist",
+    "url": "https://sessionist.ai"
+  },
+  "plugins": [
+    {
+      "name": "sessionist",
+      "source": "./skills/sessionist-connect",
+      "description": "Point your AI agent's OpenTelemetry exporter at the local Sessionist recorder and verify that one real run landed. Offers to install the recorder when none is running.",
+      "author": {
+        "name": "Sessionist",
+        "url": "https://sessionist.ai"
+      },
+      "homepage": "https://sessionist.ai/docs",
+      "repository": "https://github.com/sessionist/sessionist",
+      "license": "MIT",
+      "keywords": ["opentelemetry", "otlp", "ai-agents", "tracing", "mcp", "local-first"]
+    }
+  ]
+}

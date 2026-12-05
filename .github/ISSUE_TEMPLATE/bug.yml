@@ -1,0 +1,68 @@
+name: Report a problem
+description: Something Sessionist recorded, showed or did that looks wrong.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Issues are public, and a session file carries your prompts.** Attach one only if nothing in that run is private. For anything you cannot post here, use the private route at https://sessionist.ai/support.
+
+        Code pull requests are not accepted, so a report with evidence is the most useful thing you can send.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: One or two sentences each. If a step in the viewer or an answer from your coding agent looked wrong, say which.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sessionist version
+      description: The output of `sessionist --version` (or `npx sessionist --version`).
+      placeholder: "0.2.1"
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: Platform and Node version
+      placeholder: "macOS 15, Node 24.3"
+    validations:
+      required: true
+  - type: input
+    id: framework
+    attributes:
+      label: What emits the telemetry?
+      description: The agent framework or instrumentation library, and its version, if you know it.
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: The run
+      description: |
+        Drag the session file here. `sessionist list` shows recent runs and `sessionist export <id>` writes one as a `.session.jsonl` file. If you captured the raw OTLP batch your agent sent, attach that as well: it is the stronger evidence, because it can be replayed against the reader.
+    validations:
+      required: false
+  - type: textarea
+    id: where
+    attributes:
+      label: Where was the session when you needed it?
+      description: Optional. In the viewer, in your coding agent, in a file you were handed, somewhere else?
+    validations:
+      required: false
+  - type: textarea
+    id: who
+    attributes:
+      label: Who else needed to read it?
+      description: Optional. A teammate, a customer, nobody?
+    validations:
+      required: false
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Before you submit
+      options:
+        - label: Nothing I attached contains prompts, replies or tool results that should stay private.
+          required: true

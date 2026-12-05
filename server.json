@@ -1,0 +1,30 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.sessionist/sessionist",
+  "title": "Sessionist",
+  "description": "Read your AI agent's recorded runs. Needs the local Sessionist recorder: npx sessionist",
+  "websiteUrl": "https://sessionist.ai",
+  "repository": {
+    "url": "https://github.com/sessionist/sessionist",
+    "source": "github"
+  },
+  "version": "0.2.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "sessionist",
+      "version": "0.2.1",
+      "runtimeHint": "npx",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp",
+          "description": "Starts the read-only MCP server over stdio. The recorder is separate: npx sessionist."
+        }
+      ],
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
