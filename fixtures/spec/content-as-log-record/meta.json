@@ -1,0 +1,19 @@
+{
+  "scenario": "content-as-log-record",
+  "description": "Metadata-only chat spans plus gen_ai.client.inference.operation.details log records carrying the messages: the other current content form, on the logs signal.",
+  "generatedBy": "tools/spec-emitter/emit.ts",
+  "spec": {
+    "repository": "open-telemetry/semantic-conventions-genai",
+    "version": "v0.1.0",
+    "commit": "d0e74ba6c48bcc4ded473b1828a8212f06b23753"
+  },
+  "encoding": "protobuf",
+  "sdk": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/sdk-trace": "3.0.0",
+    "@opentelemetry/sdk-logs": "3.0.0",
+    "exporters": "0.300.0"
+  },
+  "batches": 2,
+  "notes": ""
+}

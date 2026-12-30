@@ -1,0 +1,19 @@
+{
+  "scenario": "workflow-and-plan",
+  "description": "invoke_workflow, named by gen_ai.agent.name, containing a plan span and an invoke_agent with its chat and tool: the workflow renders as a bracket, the plan as a plain span.",
+  "generatedBy": "tools/spec-emitter/emit.ts",
+  "spec": {
+    "repository": "open-telemetry/semantic-conventions-genai",
+    "version": "v0.1.0",
+    "commit": "d0e74ba6c48bcc4ded473b1828a8212f06b23753"
+  },
+  "encoding": "protobuf",
+  "sdk": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/sdk-trace": "3.0.0",
+    "@opentelemetry/sdk-logs": "3.0.0",
+    "exporters": "0.300.0"
+  },
+  "batches": 1,
+  "notes": ""
+}

@@ -1,0 +1,118 @@
+{
+  "format": 1,
+  "written_by": {
+    "language": "python",
+    "package": "sessionist 0.1.0a1",
+    "sdk": "opentelemetry-sdk 1.46.2"
+  },
+  "kind": "span",
+  "sealed": {
+    "traceId": "5b8efff798038103d269b633813fc60c",
+    "spanId": "eee19b7ec3c1b174",
+    "parentSpanId": "eee19b7ec3c1b173",
+    "name": "chat gpt-4",
+    "kind": 3,
+    "startTimeUnixNano": "1544712660000000000",
+    "endTimeUnixNano": "1544712661000000000",
+    "attributes": [
+      {
+        "key": "gen_ai.operation.name",
+        "value": {
+          "stringValue": "chat"
+        }
+      },
+      {
+        "key": "gen_ai.provider.name",
+        "value": {
+          "stringValue": "openai"
+        }
+      },
+      {
+        "key": "gen_ai.request.model",
+        "value": {
+          "stringValue": "gpt-4"
+        }
+      },
+      {
+        "key": "gen_ai.request.temperature",
+        "value": {
+          "doubleValue": 0.2
+        }
+      },
+      {
+        "key": "gen_ai.request.stream",
+        "value": {
+          "boolValue": false
+        }
+      },
+      {
+        "key": "gen_ai.response.finish_reasons",
+        "value": {
+          "arrayValue": {
+            "values": [
+              {
+                "stringValue": "stop"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "key": "gen_ai.usage.input_tokens",
+        "value": {
+          "intValue": "42"
+        }
+      },
+      {
+        "key": "gen_ai.usage.output_tokens",
+        "value": {
+          "intValue": "7"
+        }
+      },
+      {
+        "key": "server.port",
+        "value": {
+          "intValue": "443"
+        }
+      },
+      {
+        "key": "sessionist.sealed.removed",
+        "value": {
+          "stringValue": "no_key"
+        }
+      }
+    ],
+    "events": [
+      {
+        "timeUnixNano": "1544712660500000000",
+        "name": "exception",
+        "attributes": [
+          {
+            "key": "exception.type",
+            "value": {
+              "stringValue": "TimeoutError"
+            }
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "traceId": "0af7651916cd43dd8448eb211c80319c",
+        "spanId": "b7ad6b7169203331",
+        "attributes": [
+          {
+            "key": "gen_ai.operation.name",
+            "value": {
+              "stringValue": "invoke_agent"
+            }
+          }
+        ]
+      }
+    ],
+    "status": {
+      "code": 2
+    }
+  },
+  "bundle": null
+}

@@ -1,0 +1,19 @@
+{
+  "scenario": "realtime-session",
+  "description": "A realtime session: gen_ai.client.realtime_session.started and .ended log records, a user_speech span, and a realtime_inference span with messages, all carrying gen_ai.realtime_session.id. The inference is a model call; the speech span and the two session records stay plain.",
+  "generatedBy": "tools/spec-emitter/emit.ts",
+  "spec": {
+    "repository": "open-telemetry/semantic-conventions-genai",
+    "version": "v0.1.0",
+    "commit": "d0e74ba6c48bcc4ded473b1828a8212f06b23753"
+  },
+  "encoding": "protobuf",
+  "sdk": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/sdk-trace": "3.0.0",
+    "@opentelemetry/sdk-logs": "3.0.0",
+    "exporters": "0.300.0"
+  },
+  "batches": 2,
+  "notes": ""
+}

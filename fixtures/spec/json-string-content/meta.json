@@ -1,0 +1,19 @@
+{
+  "scenario": "json-string-content",
+  "description": "The also-accepted register's entry of the same name: the agent-tool-loop run with every content attribute sent as a JSON string where the convention requires a structured value. Read exactly as the structured form is, with sessionist.also_accepted naming the entry on each step read that way.",
+  "generatedBy": "tools/spec-emitter/emit.ts",
+  "spec": {
+    "repository": "open-telemetry/semantic-conventions-genai",
+    "version": "v0.1.0",
+    "commit": "d0e74ba6c48bcc4ded473b1828a8212f06b23753"
+  },
+  "encoding": "protobuf",
+  "sdk": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/sdk-trace": "3.0.0",
+    "@opentelemetry/sdk-logs": "3.0.0",
+    "exporters": "0.300.0"
+  },
+  "batches": 1,
+  "notes": "Not a feature of the pinned convention. The one scenario per also-accepted entry (docs/also-accepted.md)."
+}

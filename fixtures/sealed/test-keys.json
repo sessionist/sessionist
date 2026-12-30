@@ -1,0 +1,7 @@
+{
+  "note": "Test keys for the sample files. They are public. Never seal anything real to them.",
+  "public_key": "sessionist_pk1_co_F_u11Oae5NIAd68_CpS6zRkBD_oCLMqN73M9juSI",
+  "private_key": "sessionist_sk1_SFXg8eoGmtS4D6v43xOc7EA6OBtTxagMGPaXYUpjX1E",
+  "hash_secret": "sessionist_hs1_AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8",
+  "key_id": "bc3ddee82245d68b"
+}

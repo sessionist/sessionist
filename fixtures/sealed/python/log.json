@@ -1,0 +1,149 @@
+{
+  "format": 1,
+  "written_by": {
+    "language": "python",
+    "package": "sessionist 0.1.0a1",
+    "sdk": "opentelemetry-sdk 1.46.2"
+  },
+  "kind": "log",
+  "sealed": {
+    "timeUnixNano": "1544712661000000000",
+    "observedTimeUnixNano": "1544712661000001000",
+    "severityNumber": 9,
+    "severityText": "INFO",
+    "eventName": "gen_ai.client.inference.operation.details",
+    "attributes": [
+      {
+        "key": "gen_ai.operation.name",
+        "value": {
+          "stringValue": "chat"
+        }
+      },
+      {
+        "key": "gen_ai.request.model",
+        "value": {
+          "stringValue": "gpt-4"
+        }
+      },
+      {
+        "key": "gen_ai.conversation.id",
+        "value": {
+          "stringValue": "h1:3c4c44e29f73d602b04f2a1396924f555bf2ef7113b4dd11628b177a8dba09ce"
+        }
+      },
+      {
+        "key": "sessionist.sealed",
+        "value": {
+          "stringValue": "dUh9GVjKrY9lafpD0rEonfI1qTgzQ65f7Hw64dG+6S2VAp7lBbVcXM7KogVssg8NlOkolMHMyL0mvVlUzoWHPtEA4gAy6XtNzSX8DE31v/uJDWjA8wfk+6PxOqFOOcfCylKSSWMYBG5Wcf/BAcCKmAD+m5GeS2fELxWqZSBE23+6hCy/Sq1zgvHjLwe2VqMXY4yUz5gCrQoaDavHGLYfVZuMqgRY1bKpT/XMYVadN796lNXeJ1Cilx+t0WHK4MFzMjKykV+CRsjc5byL57DosfRWsT9kE8lcRW+NSp93lHZFzLq1iNhtD+r8sRu4ChvPzy6Fg0XACtmCriba2iXUTfEHVQWfzrfut2elXqLcxLZnPhrKelhzqNQNQG01yt3YFZO9htnzrDCeoDub1jkKtThed3hScljVLJ7oSydRumCaEcjY9h7xeDEYlcO0rXryMbtG/ct6xU5dr89QPCWXKB4iFhTAGZtXecWo1TTa9TDb++HHJEwaSM87PNos700W+LOs7iLN14j9/9nrjPLWdvHq34vjJiiUfB5j3/fN4yDrM3/RvJe2kqIo5aZnvRGNZiEPJ4x3VJfnBgpJYmQLk3qtcgg3eOUtwmxYxeIkzX67TXG0VkXih0f5RDl+qRny1SWW5RoT/TQ9nqbvLKvLrdBhXLgPMRvgbzHlu7irQvJipl1jfiXHRGh4XTsnOT7jzPc+DdEIRjbqEWHoJ0epvVIbDu81x8oOMmxz1wZgqF24dBCQWQp1/cxiREO4gGgv0D8W4XbRPNwU8o3ULOxgyH8HEF3oo0AyB85xgTtTEB6WIPwgGW9tqlzzWZTq5Lz/Z8hYpM84ZcVMvVhhdJGkvGpNHwa0D6RF4dwdJQOw1VTRTJlL35xTnbkoCa83tBQsKbrhClZqobrQRXg5LZnWyNchlvyRF6JK2exEeHQtcyz+vGBT2OONoRxxBB37rEtDD3MI7e53TFvsOSY9OducfBeuiNswq8meHkIqnUoF36sggCRWyP7Cz6CxzDwkixsqfGnlGTTARvHcGWp6lj6l637YlF5xJIXOAeuH2QfogBcgmuhuLgoiypVkBJqlDBqIN4d66xNdXQiHPmvf6GJT83XM89vbD21ZBBf1ctaE5YLYOZAA3mWT+4XIH0cNBM0OHYE+EwcN7tfxSA1XU9oZaDTmm7GiNqS/5xACL0kNAU3xGUI19c5ikev/D5Et0HSF3tO10xl+GPm8H764aVH/sfentAAzgOqLNFlRxtV7qDpBJ2/zmKTvkd8lBxEg1h3Ysx1rdjURJHVUIdNsLGeKR8+N/U8F4jhC/7sHBXjKVL28uwznmyDzFrC3HJaC0Ew4WfZvrhVijw1AvpVkyn/zel4MGXxWf2pVWjfq33bBIA1aT1i0TKu29QRQ76SH0q+sKJnFL1RgH5O6bqldjBeIm0Dvlzdunc0w197gMXe30rBBJlLdYSl+zw01Dl8FAGcu6kZnMZkcvrlDjYiVQg57mDqPb0sJ5ajwFyCxwuBLS3cseR7/m1FPxVbDmqZdoL/RBCRRMH26jiFN47sgGFxiIhPu6sOqeEmuHU/ZU+A5u4j4h7Ak7gxCS4FX8qAOWmp9MeLLOiCor5WsS/tmpmcVzUn0gobzOzT2ysc="
+        }
+      },
+      {
+        "key": "sessionist.sealed.v",
+        "value": {
+          "intValue": "1"
+        }
+      },
+      {
+        "key": "sessionist.sealed.key",
+        "value": {
+          "stringValue": "bc3ddee82245d68b"
+        }
+      },
+      {
+        "key": "sessionist.sealed.bytes",
+        "value": {
+          "intValue": "1178"
+        }
+      }
+    ],
+    "traceId": "5b8efff798038103d269b633813fc60c",
+    "spanId": "eee19b7ec3c1b174"
+  },
+  "bundle": {
+    "v": 1,
+    "logRecord": {
+      "timeUnixNano": "1544712661000000000",
+      "observedTimeUnixNano": "1544712661000001000",
+      "severityNumber": 9,
+      "severityText": "INFO",
+      "eventName": "gen_ai.client.inference.operation.details",
+      "body": {
+        "kvlistValue": {
+          "values": [
+            {
+              "key": "note",
+              "value": {
+                "stringValue": "kept for the audit"
+              }
+            },
+            {
+              "key": "attempts",
+              "value": {
+                "intValue": "2"
+              }
+            },
+            {
+              "key": "cached",
+              "value": {
+                "boolValue": false
+              }
+            },
+            {
+              "key": "scores",
+              "value": {
+                "arrayValue": {
+                  "values": [
+                    {
+                      "doubleValue": 0.25
+                    },
+                    {
+                      "doubleValue": 0.75
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "key": "nothing",
+              "value": {}
+            }
+          ]
+        }
+      },
+      "attributes": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": {
+            "stringValue": "chat"
+          }
+        },
+        {
+          "key": "gen_ai.request.model",
+          "value": {
+            "stringValue": "gpt-4"
+          }
+        },
+        {
+          "key": "gen_ai.conversation.id",
+          "value": {
+            "stringValue": "customer-8841-chat-3"
+          }
+        },
+        {
+          "key": "gen_ai.input.messages",
+          "value": {
+            "stringValue": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Where is my order? It was meant for Zoë, 東京都.\"}]}]"
+          }
+        },
+        {
+          "key": "gen_ai.output.messages",
+          "value": {
+            "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"It ships tomorrow.\"}], \"finish_reason\": \"stop\"}]"
+          }
+        }
+      ],
+      "traceId": "5b8efff798038103d269b633813fc60c",
+      "spanId": "eee19b7ec3c1b174"
+    }
+  }
+}

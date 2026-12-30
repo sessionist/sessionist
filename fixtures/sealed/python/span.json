@@ -1,0 +1,322 @@
+{
+  "format": 1,
+  "written_by": {
+    "language": "python",
+    "package": "sessionist 0.1.0a1",
+    "sdk": "opentelemetry-sdk 1.46.2"
+  },
+  "kind": "span",
+  "sealed": {
+    "traceId": "5b8efff798038103d269b633813fc60c",
+    "spanId": "eee19b7ec3c1b174",
+    "parentSpanId": "eee19b7ec3c1b173",
+    "name": "chat gpt-4",
+    "kind": 3,
+    "startTimeUnixNano": "1544712660000000000",
+    "endTimeUnixNano": "1544712661000000000",
+    "attributes": [
+      {
+        "key": "gen_ai.operation.name",
+        "value": {
+          "stringValue": "chat"
+        }
+      },
+      {
+        "key": "gen_ai.provider.name",
+        "value": {
+          "stringValue": "openai"
+        }
+      },
+      {
+        "key": "gen_ai.request.model",
+        "value": {
+          "stringValue": "gpt-4"
+        }
+      },
+      {
+        "key": "gen_ai.request.temperature",
+        "value": {
+          "doubleValue": 0.2
+        }
+      },
+      {
+        "key": "gen_ai.request.stream",
+        "value": {
+          "boolValue": false
+        }
+      },
+      {
+        "key": "gen_ai.response.finish_reasons",
+        "value": {
+          "arrayValue": {
+            "values": [
+              {
+                "stringValue": "stop"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "key": "gen_ai.usage.input_tokens",
+        "value": {
+          "intValue": "42"
+        }
+      },
+      {
+        "key": "gen_ai.usage.output_tokens",
+        "value": {
+          "intValue": "7"
+        }
+      },
+      {
+        "key": "gen_ai.conversation.id",
+        "value": {
+          "stringValue": "h1:3c4c44e29f73d602b04f2a1396924f555bf2ef7113b4dd11628b177a8dba09ce"
+        }
+      },
+      {
+        "key": "server.port",
+        "value": {
+          "intValue": "443"
+        }
+      },
+      {
+        "key": "sessionist.sealed",
+        "value": {
+          "stringValue": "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"
+        }
+      },
+      {
+        "key": "sessionist.sealed.v",
+        "value": {
+          "intValue": "1"
+        }
+      },
+      {
+        "key": "sessionist.sealed.key",
+        "value": {
+          "stringValue": "bc3ddee82245d68b"
+        }
+      },
+      {
+        "key": "sessionist.sealed.bytes",
+        "value": {
+          "intValue": "2669"
+        }
+      }
+    ],
+    "events": [
+      {
+        "timeUnixNano": "1544712660500000000",
+        "name": "exception",
+        "attributes": [
+          {
+            "key": "exception.type",
+            "value": {
+              "stringValue": "TimeoutError"
+            }
+          }
+        ]
+      }
+    ],
+    "links": [
+      {
+        "traceId": "0af7651916cd43dd8448eb211c80319c",
+        "spanId": "b7ad6b7169203331",
+        "attributes": [
+          {
+            "key": "gen_ai.operation.name",
+            "value": {
+              "stringValue": "invoke_agent"
+            }
+          }
+        ]
+      }
+    ],
+    "status": {
+      "code": 2
+    }
+  },
+  "bundle": {
+    "v": 1,
+    "span": {
+      "traceId": "5b8efff798038103d269b633813fc60c",
+      "spanId": "eee19b7ec3c1b174",
+      "parentSpanId": "eee19b7ec3c1b173",
+      "name": "chat gpt-4",
+      "kind": 3,
+      "startTimeUnixNano": "1544712660000000000",
+      "endTimeUnixNano": "1544712661000000000",
+      "attributes": [
+        {
+          "key": "gen_ai.operation.name",
+          "value": {
+            "stringValue": "chat"
+          }
+        },
+        {
+          "key": "gen_ai.provider.name",
+          "value": {
+            "stringValue": "openai"
+          }
+        },
+        {
+          "key": "gen_ai.request.model",
+          "value": {
+            "stringValue": "gpt-4"
+          }
+        },
+        {
+          "key": "gen_ai.request.temperature",
+          "value": {
+            "doubleValue": 0.2
+          }
+        },
+        {
+          "key": "gen_ai.request.stream",
+          "value": {
+            "boolValue": false
+          }
+        },
+        {
+          "key": "gen_ai.response.finish_reasons",
+          "value": {
+            "arrayValue": {
+              "values": [
+                {
+                  "stringValue": "stop"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "key": "gen_ai.usage.input_tokens",
+          "value": {
+            "intValue": "42"
+          }
+        },
+        {
+          "key": "gen_ai.usage.output_tokens",
+          "value": {
+            "intValue": "7"
+          }
+        },
+        {
+          "key": "gen_ai.conversation.id",
+          "value": {
+            "stringValue": "customer-8841-chat-3"
+          }
+        },
+        {
+          "key": "gen_ai.system_instructions",
+          "value": {
+            "stringValue": "You are a support agent for an online shop."
+          }
+        },
+        {
+          "key": "gen_ai.input.messages",
+          "value": {
+            "stringValue": "[{\"role\": \"user\", \"parts\": [{\"type\": \"text\", \"content\": \"Where is my order? It was meant for Zoë, 東京都.\"}]}]"
+          }
+        },
+        {
+          "key": "gen_ai.output.messages",
+          "value": {
+            "stringValue": "[{\"role\": \"assistant\", \"parts\": [{\"type\": \"text\", \"content\": \"It ships tomorrow.\"}], \"finish_reason\": \"stop\"}]"
+          }
+        },
+        {
+          "key": "gen_ai.agent.name",
+          "value": {
+            "stringValue": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+          }
+        },
+        {
+          "key": "server.address",
+          "value": {
+            "stringValue": "llm.internal.example"
+          }
+        },
+        {
+          "key": "server.port",
+          "value": {
+            "intValue": "443"
+          }
+        },
+        {
+          "key": "app.customer.tier",
+          "value": {
+            "stringValue": "gold"
+          }
+        },
+        {
+          "key": "app.retry.delays",
+          "value": {
+            "arrayValue": {
+              "values": [
+                {
+                  "doubleValue": 0.5
+                },
+                {
+                  "doubleValue": 1.5
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "events": [
+        {
+          "timeUnixNano": "1544712660500000000",
+          "name": "exception",
+          "attributes": [
+            {
+              "key": "exception.type",
+              "value": {
+                "stringValue": "TimeoutError"
+              }
+            },
+            {
+              "key": "exception.message",
+              "value": {
+                "stringValue": "no answer from llm.internal.example after 30 s"
+              }
+            },
+            {
+              "key": "exception.stacktrace",
+              "value": {
+                "stringValue": "Traceback (most recent call last): ..."
+              }
+            }
+          ]
+        }
+      ],
+      "links": [
+        {
+          "traceId": "0af7651916cd43dd8448eb211c80319c",
+          "spanId": "b7ad6b7169203331",
+          "attributes": [
+            {
+              "key": "gen_ai.operation.name",
+              "value": {
+                "stringValue": "invoke_agent"
+              }
+            },
+            {
+              "key": "app.reason",
+              "value": {
+                "stringValue": "handed over by the billing agent"
+              }
+            }
+          ]
+        }
+      ],
+      "status": {
+        "code": 2,
+        "message": "the provider timed out while answering customer 8841"
+      }
+    }
+  }
+}

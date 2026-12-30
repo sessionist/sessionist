@@ -1,0 +1,19 @@
+{
+  "scenario": "other-operations",
+  "description": "embeddings, text_completion, generate_content (inference operations, become model calls); create_agent and plan (convention operations that stay plain spans); one operation name outside the convention (stays a plain span, nothing guessed).",
+  "generatedBy": "tools/spec-emitter/emit.ts",
+  "spec": {
+    "repository": "open-telemetry/semantic-conventions-genai",
+    "version": "v0.1.0",
+    "commit": "d0e74ba6c48bcc4ded473b1828a8212f06b23753"
+  },
+  "encoding": "protobuf",
+  "sdk": {
+    "@opentelemetry/api": "1.10.0",
+    "@opentelemetry/sdk-trace": "3.0.0",
+    "@opentelemetry/sdk-logs": "3.0.0",
+    "exporters": "0.300.0"
+  },
+  "batches": 1,
+  "notes": ""
+}
